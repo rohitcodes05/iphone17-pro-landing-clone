@@ -1,0 +1,22 @@
+aaj display flex padhna hai 
+
+display flex me :- align-items use hota hai column k liye jo ki hade khde hai y axis k liye .
+                   justify-content use hota hai row yni horizontal yani x axis ke liye .
+
+                   center , space around , space between , space evenly .
+
+                   remix icon ka use krna hai kuch lagane k liye icon 
+                   github -> cdn copy -> html me css k pas paste -> copy link from site -> then jaha lagana hai paste krdo .
+
+            font theft-- inspect and in network download img and fonts 
+
+
+
+
+             task:-
+
+          div   nav bar -- apple icon , mac,ipad,iphone,watch,vision,airpods,entertainment,support,search icon, bag icon 
+
+             div center -- h1 iphone 17 pro big ,, h3 all out pro,, two buttons -larn more & buy , ovel shape border 
+
+             image in  center div 
